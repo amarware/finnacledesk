@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
-2.
+1.The user asks a question on the chat page, and the server passes it to handler.py. It calls Gemini through gemini_client.py and displays the answer. We can separate these files to make the project easier to manage and fix.
+2.We use RAG to search the finance handbook before Gemini generates an answer. The found_rule_ids() function in handbook_search.py checks whether the mentioned rule IDs were actually retrieved, so fake rules like FIN-099 are not shown as sources.
 3.
-4.
-5.
-6.
-7.
-8.
+4.Our system tries to connect to Gemini a maximum of 3 times. The waiting time increases after each failure. If all attempts fail, it displays a friendly error message instead of crashing.
+5.We send the user's question and system instructions to Gemini. We use dummy company data and keep API keys in the .env file for security.
+6.We use vector embeddings, cosine similarity and the Top-K algorithm to find the 5 most relevant rules from the handbook. We also use a Python set to quickly check whether the rule IDs mentioned in the answer are valid retrieved sources.
+7.We collect the actual input and output token counts from Gemini. We use LangSmith to check the cost and measure the total time taken to generate the answer.
+8.I set up the project, installed the required packages and initialized Git. I ran the initial tests and got 6 failed and 1 skipped, then reviewed Kiro's requirements for implementing call_gemini().
