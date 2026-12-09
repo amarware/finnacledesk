@@ -136,3 +136,8 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 **Student said:** "Please make sure guide-docs/guide-state.md and audit.md are up to date. Then run git add -A and check the staged files for keys with this one command, which prints file names only: git grep --cached -lE "AIza[0-9A-Za-z_-]{30}|lsv2_[a-z]{2}_". Never open or search .env. If the command lists no files, show me the staged files, then commit with the message "Module 1: the Gemini call"."
 **Done:** Updating guide-state.md and audit.md, preparing for commit
 **Decision:** Proceeding with git operations
+
+## Finish, 2026-12-09T13:56:15Z
+**Student said:** (commit requested)
+**Done:** Updated guide-state.md and audit.md, ran git add -A, verified no API keys in staged files, committed with message "Module 1: the Gemini call", working directory clean
+**Decision:** Module 1 complete
