@@ -11,7 +11,7 @@ D. Other (please describe)
 **Recommended:** A
 **Reason:** The CSV has dates in YYYY-MM-DD format already, and the tests expect this format. No need to convert.
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -26,7 +26,7 @@ D. Other (please describe)
 **Recommended:** B
 **Reason:** The test checks that "asker" appears in the error message (lowercase), so this is clear and passes the test.
 
-[Answer]: 
+[Answer]: B
 
 ---
 
@@ -41,7 +41,7 @@ D. Other (please describe)
 **Recommended:** A
 **Reason:** Follows the pattern in search_handbook where SearchHandbookInput validates the inputs. For consistency, create a GetMyExpenseClaimsInput with no fields.
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -56,7 +56,7 @@ D. Other (please describe)
 **Recommended:** A
 **Reason:** The dataset is small (synthetic test data), so simplicity is better than optimization. Use Python's csv.DictReader, filter the rows, and sort by submitted_on.
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -71,7 +71,7 @@ D. Other (please describe)
 **Recommended:** A
 **Reason:** Test test_claims_come_newest_first expects E012's claims in order EXP-0031, EXP-0027. Looking at the CSV, EXP-0031 has submitted_on=2026-12-02, EXP-0027 has submitted_on=2026-11-21. This confirms newest is by submitted_on descending.
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -86,7 +86,7 @@ D. Other (please describe)
 **Recommended:** A
 **Reason:** Follows the existing pattern in search_handbook, which logs at INFO level. Helps with debugging and audit trails.
 
-[Answer]: 
+[Answer]: A
 
 ---
 
