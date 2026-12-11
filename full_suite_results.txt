@@ -1,0 +1,19 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\warea\Workspaces\FinnacleDesk
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0, langsmith-0.15.1, cov-7.1.0
+collected 62 items
+
+tests\test_given_approvals.py .......                                    [ 11%]
+tests\test_given_handler.py ....                                         [ 17%]
+tests\test_given_receipts.py .........                                   [ 32%]
+tests\test_module3a.py .......                                           [ 43%]
+tests\test_module3b.py ............                                      [ 62%]
+tests\test_module4.py ...........                                        [ 80%]
+tests\test_module5.py .........                                          [ 95%]
+tests\test_module6.py ...                                                [100%]
+
+============================= 62 passed in 42.24s =============================
+
